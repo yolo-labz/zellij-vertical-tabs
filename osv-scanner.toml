@@ -21,19 +21,19 @@ id = "RUSTSEC-2024-0370"
 reason = "proc-macro-error unmaintained; build-time proc macro of clap 3/structopt inside zellij-tile, no runtime effect"
 
 # Unfixed RustSec advisories, all informational "unmaintained" (no patched version, no severity).
-# Reviewed 22/11/2026. Expires 22/12/2026: re-review then.
+# Re-reviewed 19/12/2026 against current advisory data: all three still reported, no fix. Expires 31/01/2027: re-review then.
 
 [[IgnoredVulns]]
 id = "RUSTSEC-2026-0542"
-effectiveUntil = 2026-12-22
-reason = "no patched version on 22/11/2026; review on expiry"
+effectiveUntil = 2027-01-31
+reason = "still reported with no patched version on 19/12/2026 (informational unmaintained); review on expiry"
 
 [[IgnoredVulns]]
 id = "RUSTSEC-2026-0543"
-effectiveUntil = 2026-12-22
-reason = "no patched version on 22/11/2026; review on expiry"
+effectiveUntil = 2027-01-31
+reason = "still reported with no patched version on 19/12/2026 (informational unmaintained); review on expiry"
 
 [[IgnoredVulns]]
 id = "RUSTSEC-2026-0555"
-effectiveUntil = 2026-12-22
-reason = "no patched version on 22/11/2026; review on expiry"
+effectiveUntil = 2027-01-31
+reason = "still reported with no patched version on 19/12/2026 (informational unmaintained); review on expiry"
